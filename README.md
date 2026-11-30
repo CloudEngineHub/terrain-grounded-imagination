@@ -23,6 +23,32 @@ Terrain-grounded imagination (TGI) trains legged locomotion policies entirely in
 - **Impact penalty.** Imagined contact forces above a threshold are penalized, so the policy learns to avoid hard impacts before they happen.
 - **Curriculum.** A success-guided sampler picks the terrain types and difficulties.
 
+## Rollouts in sim and real
+
+<table>
+  <tr>
+    <td width="50%"><img src="media/course.gif" width="100%" alt="G1 walking a course of tilted slabs, stairs and stepping stones"></td>
+    <td width="50%"><img src="media/corridor.gif" width="100%" alt="G1 walking through a walled corridor of stepping stones, blocks and stairs"></td>
+  </tr>
+  <tr>
+    <td align="center">Course</td>
+    <td align="center">Corridor</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="media/rough.gif" width="100%" alt="G1 walking over rough terrain"></td>
+    <td width="50%"><img src="media/waves.gif" width="100%" alt="G1 walking over steep waves"></td>
+  </tr>
+  <tr>
+    <td align="center">Rough terrain</td>
+    <td align="center">Steep waves</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="media/hardware.gif" width="480" alt="G1 climbing wooden stairs and stepping down onto a pallet in a lab hall"><br>
+  Testing on hardware
+</p>
+
 ## Installation
 
 Tested on Linux with Isaac Lab 3.0.0 (Isaac Sim 6.1, Newton 1.6.1, PyTorch 2.11). Install [Isaac Lab 3.0](https://isaac-sim.github.io/IsaacLab/), then, in its Python environment:
