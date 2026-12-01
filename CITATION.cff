@@ -5,8 +5,8 @@ message: >-
 type: software
 title: "Terrain-Grounded Imagination"
 abstract: >-
-  A recipe for training humanoid locomotion on sparse and rough terrain through
-  a world model with differentiable heightmap lookups.
+  A recipe for training perceptive legged locomotion through a world model, for
+  the Unitree G1 humanoid and the ANYmal-D quadruped.
 authors:
   - family-names: Heyrman
     given-names: Matthias
@@ -17,16 +17,17 @@ authors:
 repository-code: "https://github.com/leggedrobotics/terrain-grounded-imagination"
 license: MIT
 preferred-citation:
-  type: unpublished
-  title: "Terrain-Grounded Imagination: A Recipe for Humanoid Locomotion on Sparse Terrain through World Models"
+  type: article
+  title: "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model"
   authors:
     - family-names: Heyrman
       given-names: Matthias
     - family-names: Hutter
       given-names: Marco
   year: 2026
-  notes: "Code: https://github.com/leggedrobotics/terrain-grounded-imagination"
-  url: "https://github.com/leggedrobotics/terrain-grounded-imagination"
+  journal: "arXiv preprint arXiv:2611.41771"
+  doi: "10.48550/arXiv.2611.41771"
+  url: "https://arxiv.org/abs/2611.41771"
 references:
   - type: article
     title: "Watch Your Step: Anticipated Perception for Humanoid Locomotion"
