@@ -10,12 +10,12 @@
     <td width="50%"><img src="media/anymal_3d.gif" width="100%" alt="ANYmal-D in MuJoCo: climbing a 0.9 m box with the world model's 3D terrain lookups, stepping stones, stairs down with the imagined and simulated landing force, spring-loaded tiles and soft foam"></td>
   </tr>
   <tr>
-    <td align="center"><b>2D TGI</b>: Unitree G1</td>
+    <td align="center"><b>2.5D TGI</b>: Unitree G1</td>
     <td align="center"><b>3D TGI</b>: ANYmal-D</td>
   </tr>
 </table>
 
-Terrain-grounded imagination (TGI) trains legged locomotion policies entirely inside a learned world model. This repository contains [2D TGI for the Unitree G1](#2d-tgi-with-unitree-g1), [3D TGI for the Unitree G1](#3d-tgi-with-unitree-g1) and [3D TGI for ANYmal-D](#3d-tgi-with-anymal-d).
+Terrain-grounded imagination (TGI) trains legged locomotion policies entirely inside a learned world model. This repository contains [2.5D TGI for the Unitree G1](#25d-tgi-with-unitree-g1), [3D TGI for the Unitree G1](#3d-tgi-with-unitree-g1) and [3D TGI for ANYmal-D](#3d-tgi-with-anymal-d).
 
 ## How it works
 
@@ -40,9 +40,9 @@ pip install -e tgi_g1_3d
 pip install -e tgi_anymal
 ```
 
-`fpm/` holds the G1 environments and the FPM of [foothold-prediction-model](https://github.com/leggedrobotics/foothold-prediction-model), `tgi/` the 2D G1 training, `tgi_g1_3d/` the 3D G1 training and `tgi_anymal/` the 3D ANYmal-D training.
+`fpm/` holds the G1 environments and the FPM of [foothold-prediction-model](https://github.com/leggedrobotics/foothold-prediction-model), `tgi/` the 2.5D G1 training, `tgi_g1_3d/` the 3D G1 training and `tgi_anymal/` the 3D ANYmal-D training.
 
-## 2D TGI with Unitree G1
+## 2.5D TGI with Unitree G1
 
 - **Environment.** The `fpm` G1 environment on Newton physics: velocity commands over stairs, gaps, pits and stepping stones.
 - **Terrain input.** The heightmap under the pelvis and the soles.
