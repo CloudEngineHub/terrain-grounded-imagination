@@ -23,7 +23,7 @@ Terrain-grounded imagination (TGI) trains legged locomotion policies entirely in
 - **Terrain from the simulator.** The terrain is not learned: the world model, rewards, terminations, critic and perception read it from the simulator through differentiable lookups, so edges and gaps stay exact in imagination.
 - **Training in imagination.** From simulator states, the policy rolls the world model out for 32 steps (0.64 s) and is updated by backpropagating the return through the model and the lookups, with a critic after the last step.
 - **Gradient cut.** At imagined touchdowns on poorly supported terrain the backpropagated gradient is unreliable, so the return is cut there and the critic takes over.
-- **Foothold perception.** A foothold prediction model (FPM) predicts the next footholds, and the policy sees the terrain only around them, in the simulator and in imagination ([Watch Your Step](https://leggedrobotics.github.io/watch-your-step/)).
+- **Perception.** The recipe is not tied to one perception model: any perception that reads the terrain through the lookups works the same in the simulator and in imagination. We show two: foothold perception from [Watch Your Step](https://leggedrobotics.github.io/watch-your-step/), where a foothold prediction model (FPM) predicts the next footholds and the policy sees the terrain only around them, and a voxel-based visual perception from an egocentric LiDAR scan.
 - **Impact penalty.** Imagined contact forces above a threshold are penalized, so the policy learns to avoid hard impacts before they happen.
 - **Curriculum.** A success-guided sampler picks the terrain types and difficulties.
 
@@ -157,7 +157,7 @@ On the three overhang terrains no episode ends in a fall, 0.6 % end with a body 
 
 ## 3D TGI with ANYmal-D
 
-- **Environment.** Isaac Lab's ANYmal-D rough-terrain task on Newton physics with its ANYdrive LSTM actuator model: reach a goal within 8 s over climbs, gaps, pits, boxes, stairs and stepping stones.
+- **Environment.** Isaac Lab's ANYmal-D rough-terrain task on Newton physics: reach a goal within 8 s over climbs, gaps, pits, boxes, stairs and stepping stones.
 - **Terrain input in 3D.** The distance and direction from each foot and from spheres on the knees, shanks, thighs and body to the nearest surface, including walls.
 - **Contacts on every body part.** The world model predicts the contact force on each foot and body part, such as a knee pressing on a wall during a climb or the impact of a landing; foot forces above 600 N are penalized.
 
