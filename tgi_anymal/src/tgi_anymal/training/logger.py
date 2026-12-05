@@ -21,7 +21,7 @@ class TrainLogger:
         self.log_every = log_every
         self.terrain_names = terrain_names
         self.csv = open(os.path.join(log_dir, "train_log.csv"), "a")
-        if not resume:
+        if not resume or self.csv.tell() == 0:
             self.csv.write(COLUMNS + "\n")
         self.sim = {k: [] for k in ("r", "goal_dist", "ep_len", "ep_ret", "term", "done", "level")}
         self.upd = {k: [] for k in ("wm", "wm8", "acc", "fpm", "pi", "v", "ir", "gn", "surv")}
