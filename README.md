@@ -15,7 +15,7 @@
   </tr>
 </table>
 
-Terrain-grounded imagination (TGI) trains legged locomotion policies entirely inside a learned world model. This repository contains [2.5D TGI for the Unitree G1](#25d-tgi-with-unitree-g1), [3D TGI for the Unitree G1](#3d-tgi-with-unitree-g1) and [3D TGI for ANYmal-D](#3d-tgi-with-anymal-d).
+Terrain-grounded imagination (TGI) trains legged locomotion policies on typical generated training terrains entirely inside a learned world model. The framework can be adapted to other perception inputs (elevation maps, 3D voxels and depth cameras have been tested), robots and tasks, and we encourage you to use it to speed up your training. As example tasks, this repository contains [2.5D TGI for the Unitree G1](#25d-tgi-with-unitree-g1), [3D TGI for the Unitree G1](#3d-tgi-with-unitree-g1) and [3D TGI for ANYmal-D](#3d-tgi-with-anymal-d). If you find this repository helpful in your work or research, please cite it using the [citation](#citation) below.
 
 ## How it works
 
