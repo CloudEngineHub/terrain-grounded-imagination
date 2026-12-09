@@ -211,7 +211,7 @@ TGI builds on:
 
 ## Citation
 
-If you use this code, please cite:
+If you this work or code useful, please cite:
 
 ```bibtex
 @misc{heyrman2026tgi,
